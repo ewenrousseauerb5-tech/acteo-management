@@ -8,7 +8,8 @@ interface NavbarProps {
 }
 
 const links = [
-  { label: 'Formations', href: '#services' },
+  { label: 'Le parcours', href: '#services' },
+  { label: 'Formules', href: '#formules' },
   { label: 'Méthode', href: '#courses' },
   { label: 'Équipe', href: '#about' },
   { label: 'Témoignages', href: '#reviews' },

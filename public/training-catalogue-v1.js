@@ -1,5 +1,6 @@
+import { chooseFormula } from './parcours-v3.js?v=20261129';
 const catalogueUrl = new URL('./programmes-formations.json', import.meta.url);
-catalogueUrl.searchParams.set('v', '20261019-j14');
+catalogueUrl.searchParams.set('v', '20261129-parcours');
 const svg = (name) => {
   const paths = {
     leadership: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
@@ -37,24 +38,9 @@ let dialog;
 let previousOverflow;
 let trigger;
 function closeProgramme() { dialog?.close(); }
-function contact(course, company) {
+function contact(course, complete) {
   closeProgramme();
-  const form = document.querySelector('#contact form');
-  const select = form?.querySelector('select[name="service"]');
-  const subjects = ['Leadership', 'Communication', 'Management transversal', 'Résolution de problèmes', 'ISO 9001 ou ISO 14001'];
-  if (select) {
-    select.value = company ? 'Formation sur mesure' : subjects[['leadership', 'communication', 'organisation', 'efficacite', 'iso'].indexOf(course.id)];
-    select.dispatchEvent(new Event('change', { bubbles: true }));
-  }
-  const message = form?.querySelector('textarea[name="message"]');
-  if (message && !message.value) {
-    message.value = company
-      ? `Bonjour, je souhaite organiser la formation « ${course.title} » dans mon entreprise.`
-      : `Bonjour, je souhaite m’inscrire à la formation « ${course.title} », session du ${course.session}.`;
-    message.dispatchEvent(new Event('input', { bubbles: true }));
-  }
-  document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  window.setTimeout(() => form?.querySelector('input[name="name"]')?.focus({ preventScroll: true }), 350);
+  chooseFormula(complete ? 'Formule Essentiel' : 'Un mois à la carte', complete ? '' : course.title);
 }
 function action(label, className, callback) {
   const button = el('button', className, label);
@@ -88,15 +74,15 @@ function openProgramme(course, opener) {
   title.id = 'formation-dialog-title';
   const badges = el('div', 'programme-badges');
   badges.append(el('span', '', course.duration), el('span', '', course.format));
-  cover.append(el('p', 'programme-category', course.category), title, el('p', 'programme-intro', course.intro), badges);
-  const coverCTA = action('Je m’inscris', 'programme-primary', () => contact(course, false));
+  cover.append(el('p', 'programme-category', `Mois ${course.month} · ${course.category}`), title, el('p', 'programme-intro', course.intro), badges);
+  const coverCTA = action('Suivre ce mois seul', 'programme-primary', () => contact(course, false));
   coverCTA.append(svg('arrow'));
   cover.append(coverCTA);
   const body = el('div', 'programme-body');
   body.append(section('Pour qui', el('p', '', course.audience)));
   const objectives = el('ul', 'programme-objectives');
   course.objectives.forEach(text => objectives.append(el('li', '', text)));
-  body.append(section('À l’issue de la formation, vous saurez…', objectives));
+  body.append(section('À l’issue du mois, vous saurez…', objectives));
   if (course.method) body.append(section('La méthode SORAVV', el('p', '', course.method.replace('La méthode SORAVV : ', ''))));
   const timeline = el('ol', 'programme-timeline');
   course.schedule.forEach(row => {
@@ -107,28 +93,25 @@ function openProgramme(course, opener) {
     item.append(el('span', 'programme-time', row.time), copy);
     timeline.append(item);
   });
-  const programme = section('Le programme, étape par étape', timeline);
+  const programme = section('Le programme de la demi-journée', timeline);
   if (course.programmeNote) programme.append(el('p', 'programme-note', course.programmeNote));
   body.append(programme);
+  const workshops = el('ul', 'programme-objectives');
+  course.workshops.forEach((text, index) => workshops.append(el('li', '', `Vendredi ${index === 0 ? 2 : 4} · ${text}`)));
+  body.append(section('Les deux ateliers', workshops));
   const followup = section('Le suivi à J+14', el('p', '', course.followUp));
   followup.classList.add('programme-followup');
-  followup.append(el('p', 'programme-note', '1 heure en visioconférence' + (course.followUpDate ? ` · ${course.followUpDate}` : '')));
+  followup.append(el('p', 'programme-note', 'Vendredi 3 · 1 heure en visioconférence'));
   body.append(followup, section('Ce que vous emportez', el('p', '', course.takeaways)));
   const info = el('dl', 'programme-practical');
-  [['Prochaine session', course.session], ['Horaires', course.hours], ['Format', course.format], ['Groupe', course.group], ['Langues', course.languages], ['Tarif', course.price]].forEach(([key, value]) => {
+  [['Promotion', course.session], ['Horaires', course.hours], ['Format', course.format], ['Groupe', course.group], ['Langues', course.languages], ['Tarif', course.price]].forEach(([key, value]) => {
     const pair = el('div'); pair.append(el('dt', '', key), el('dd', '', value)); info.append(pair);
   });
-  const practical = section('Informations pratiques', info);
+  const practical = section('Format', info);
   if (course.moduleNote) practical.append(el('p', 'programme-note', course.moduleNote));
   body.append(practical);
-  const trainer = el('div', 'programme-trainer');
-  const portrait = el('img');
-  portrait.src = course.trainerPhoto; portrait.alt = course.trainerName; portrait.loading = 'lazy';
-  const bio = el('div'); bio.append(el('h4', '', course.trainerName), el('p', '', course.trainer.replace(/^(?:Votre formateur|Votre formatrice|Vos formateurs) : /, '')));
-  trainer.append(portrait, bio);
-  body.append(section(course.id === 'iso' ? 'Votre formatrice' : course.id === 'organisation' ? 'Vos formateurs' : 'Votre formateur', trainer));
   const footer = el('footer', 'programme-footer');
-  footer.append(action('Je m’inscris', 'programme-primary', () => contact(course, false)), action('Organiser cette formation dans mon entreprise', 'programme-secondary', () => contact(course, true)));
+  footer.append(action('Suivre ce mois seul', 'programme-primary', () => contact(course, false)), action('Suivre le parcours complet', 'programme-secondary', () => contact(course, true)));
   dialog.append(close, cover, body, footer);
   previousOverflow = document.body.style.overflow;
   document.body.style.overflow = 'hidden';
@@ -145,7 +128,7 @@ function mountCatalogue(courses) {
       card.dataset.course = course.id;
       const top = el('div', 'programme-card-top');
       const icon = el('span', 'programme-card-icon'); icon.append(svg(course.id));
-      top.append(icon, el('span', 'programme-card-number', String(index + 1).padStart(2, '0')));
+      top.append(icon, el('span', 'programme-card-number', `Mois ${course.month}`));
       const title = el('h3', '', course.title);
       const duration = el('p', 'programme-duration'); duration.append(svg('clock'), document.createTextNode(course.duration));
       const button = action('Voir le programme', 'programme-card-button', () => openProgramme(course, button));
@@ -155,7 +138,8 @@ function mountCatalogue(courses) {
       card.addEventListener('click', (event) => {
         if (!event.target.closest('button, a')) openProgramme(course, button);
       });
-      card.append(top, el('p', 'programme-category', course.category), title, el('p', 'programme-teaser', course.teaser), duration, button);
+      const singleMonth = action('Suivre ce mois seul', 'programme-month-button', () => contact(course, false));
+      card.append(top, el('p', 'programme-category', course.category), title, el('p', 'programme-teaser', course.teaser), duration, button, singleMonth);
       return card;
     }));
     grid.removeAttribute('aria-busy');

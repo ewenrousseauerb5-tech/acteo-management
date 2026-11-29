@@ -26,7 +26,7 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           </span>
         </a>
         <p>
-          Des formations-actions pour transformer les acquis en résultats concrets, sur le terrain.
+          Un parcours de formations-actions pour transformer les acquis en résultats concrets, sur le terrain.
         </p>
       </div>
 
@@ -36,6 +36,10 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           <a href="mailto:d.bessot@acteomanagement.com">
             <Mail aria-hidden="true" size={16} />
             d.bessot@acteomanagement.com
+          </a>
+          <a href="mailto:laurent@acteomanagement.com">
+            <Mail aria-hidden="true" size={16} />
+            laurent@acteomanagement.com
           </a>
           <a href="tel:+34606951926">
             <Phone aria-hidden="true" size={16} />
@@ -49,7 +53,8 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
         <div className="footer-links">
           <h3>Liens</h3>
-          <a href="#services">Formations</a>
+          <a href="#services">Le parcours</a>
+          <a href="#formules">Formules</a>
           <a href="#courses">Méthode Acteo</a>
           <a href="#reviews">Témoignages</a>
           <a href="#contact">Échanger sur mon besoin</a>

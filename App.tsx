@@ -57,24 +57,28 @@ const reviews = [
   {
     quote:
       'We did not touch the software. We focused on another type of touch: the human touch.',
+    translation: 'Nous n’avons pas touché au logiciel. Nous avons travaillé un autre type de contact : le contact humain.',
     name: 'Jurjen Julianus',
     role: 'Manager Presales Benelux, CCH Tagetik - Wolters Kluwer',
   },
   {
     quote:
       'His dynamic approach and his capacity to engage all experts in a sales transformation.',
+    translation: 'Son approche dynamique et sa capacité à embarquer tous les experts dans une transformation commerciale.',
     name: 'Eric Leger',
     role: 'Associate Partner, KPMG',
   },
   {
     quote:
       'Son regard externe, précis et pragmatique m’a permis de prendre du recul, de poser un cadre clair et d’avancer avec méthode.',
+    translation: '',
     name: 'Fanny Kleniec',
     role: 'Business Developer Director, ex-CCH Tagetik',
   },
   {
     quote:
       'Laurent ne se limite pas à un coaching théorique : il comprend les réalités du terrain.',
+    translation: '',
     name: 'Badr Chtouki',
     role: 'CEO, Impactera',
   },
@@ -210,26 +214,25 @@ function App() {
               </div>
               <h1>Faire grandir ceux qui portent vos projets</h1>
               <p className="hero-lead">
-                Des formations-actions en leadership, organisation et efficacité pour transformer
-                les acquis en résultats concrets.
+                Un parcours de formations-actions en 5 mois : leadership, communication, efficacité, résolution de problèmes et système de management. À suivre en entier ou un mois à la fois.
               </p>
               <div className="hero-promise">
                 <strong>On apprend. On applique. On échange. On progresse.</strong>
                 <span>
-                  Chaque formation associe apport méthodologique, exemples concrets, mise en
-                  pratique et suivi 14 jours plus tard sur vos situations réelles.
+                  Chaque mois, un thème et quatre vendredis : une demi-journée pour poser les bases, des ateliers interactifs sur vos situations réelles, et une heure de suivi à J+14 pour ancrer les acquis.
                 </span>
               </div>
               <div className="hero-actions">
                 <a href="#services" className="primary-action">
-                  Découvrir les formations
+                  Découvrir le parcours
                   <ChevronRight aria-hidden="true" size={18} />
                 </a>
-                <a href={bookingUrl} target="_blank" rel="noreferrer" className="secondary-action">
-                  Réserver un appel de 30 min
+                <a href="#formules" className="secondary-action">
+                  Choisir ma formule
                   <ChevronRight aria-hidden="true" size={18} />
                 </a>
               </div>
+              <a href={bookingUrl} target="_blank" rel="noreferrer" className="hero-booking">ou réserver un appel de 30 min</a>
               <div className="hero-signature">
                 <strong>Laurent Rousseau &amp; Delphine Bessot</strong>
                 <span>France · Espagne · International</span>
@@ -260,25 +263,41 @@ function App() {
 
         <section id="services" className="section-block services-block">
           <div className="section-heading">
-            <span className="section-kicker">Formations</span>
-            <h2>Cinq formations pour faire avancer votre organisation.</h2>
+            <span className="section-kicker">Le parcours</span>
+            <h2>5 mois pour faire progresser vos managers et votre organisation.</h2>
+            <p className="parcours-introduction">Un thème par mois, dans un ordre qui a du sens : on commence par soi et son équipe, on termine par le système qui apporte la cohésion à l’organisation. Chaque mois peut aussi se suivre seul.</p>
           </div>
 
           <div className="services-grid" aria-busy="true">
             <p className="programme-loading">Chargement des programmes…</p>
           </div>
           <p className="session-note">
-            Nous privilégions les petits groupes pour favoriser les échanges et la mise en
-            pratique. La session est confirmée à partir de 5 participants. Vous serez informé(e)
-            au plus tard 5 jours avant la date prévue.
+            Prochaine promotion : dates à confirmer. Groupes de 5 à 10 participants pour garder de vrais échanges.
           </p>
+        </section>
+
+        <section id="formules" className="section-block formulas-block" aria-label="Formules" />
+
+        <section className="custom-training-band">
+          <div>
+            <span className="section-kicker">Formation sur mesure</span>
+            <h2>Un autre besoin ?</h2>
+            <p>
+              Négociation, prise de parole, IA, formation de formateurs… Nous concevons la
+              formation-action qui vous correspond.
+            </p>
+          </div>
+          <a href="#contact" className="primary-action">
+            Nous consulter
+            <ArrowUpRight aria-hidden="true" size={18} />
+          </a>
         </section>
 
         <section id="courses" className="section-block course-band">
           <div className="course-intro">
             <span className="section-kicker">Comment ça marche</span>
-            <h2>Quelques heures pour comprendre. 14 jours pour expérimenter.</h2>
-            <div className="course-motion" aria-label="Méthode Acteo : comprendre, appliquer, ancrer à J+14 et optimiser">
+            <h2>Chaque mois : comprendre, appliquer, ancrer.</h2>
+            <div className="course-motion" aria-label="Méthode Acteo : comprendre, appliquer, ancrer à J+14 et progresser">
               <div className="motion-heading">
                 <span>Méthode Acteo</span>
                 <strong>De la complexité à l’action</strong>
@@ -288,10 +307,10 @@ function App() {
                   <i />
                 </span>
                 {[
-                  ['01', 'Comprendre', 'Concepts · méthodes · situations réelles'],
-                  ['02', 'Appliquer', 'Outils · expérimentation terrain'],
-                  ['03', 'Ancrer', 'Réunion de suivi à J+14'],
-                  ['04', 'Optimiser', 'Retours · ajustements · progrès'],
+                  ['01', 'Comprendre', 'Vendredi 1 · Les bases'],
+                  ['02', 'Appliquer', 'Vendredi 2 · Atelier 1'],
+                  ['03', 'Ancrer', 'Vendredi 3 · Suivi à J+14'],
+                  ['04', 'Progresser', 'Vendredi 4 · Atelier 2'],
                 ].map(([number, title, detail], index) => (
                   <div className={`motion-step ${courseStep === index ? 'is-active' : ''}`} key={number}>
                     <b>{number}</b>
@@ -307,29 +326,29 @@ function App() {
           <div className="course-list">
             <div>
               <GraduationCap aria-hidden="true" />
-              <span className="course-date">J0</span>
+              <span className="course-date">Vendredi 1</span>
               <h3>Comprendre</h3>
-              <p>Acquérir les concepts, les méthodes et les outils à partir de vos situations réelles.</p>
+              <p>Une demi-journée pour acquérir les concepts, les méthodes et les outils à partir de vos situations réelles.</p>
             </div>
             <div>
               <Target aria-hidden="true" />
-              <span className="course-date">J+1 à J+13</span>
+              <span className="course-date">Vendredi 2</span>
               <h3>Appliquer</h3>
-              <p>Expérimenter les outils sur le terrain et mettre votre plan d’action en pratique.</p>
+              <p>Un premier atelier pour partager vos essais sur le terrain.</p>
             </div>
             <div>
               <UsersRound aria-hidden="true" />
-              <span className="course-date">J+14 · Réunion de suivi</span>
+              <span className="course-date">Vendredi 3 · J+14</span>
               <h3>Ancrer</h3>
-              <p>Une réunion à 14 jours pour partager vos retours d’expérience, lever les blocages et consolider les acquis.</p>
+              <p>Une heure pour partager vos retours, lever les blocages et consolider les acquis.</p>
             </div>
             <div>
               <ClipboardCheck aria-hidden="true" />
-              <span className="course-date">Après J+14</span>
-              <h3>Optimiser</h3>
-              <p>Ajuster vos pratiques à partir des retours terrain et poursuivre les progrès dans la durée.</p>
+              <span className="course-date">Vendredi 4</span>
+              <h3>Progresser</h3>
+              <p>Un second atelier pour approfondir, avant le thème suivant.</p>
             </div>
-            <p className="course-closing">Comprendre → Appliquer → Ancrer → Optimiser</p>
+            <p className="course-closing">Comprendre → Appliquer → Ancrer → Progresser</p>
           </div>
         </section>
 
@@ -350,10 +369,10 @@ function App() {
             <div className="profile-list">
               <article>
                 <h3>Delphine Bessot</h3>
-                <strong>Organisation · Management transverse · QSE-RSE</strong>
+                <strong>Organisation · Management transverse · Systèmes de management</strong>
                 <p>
                   25 ans d’expérience en entreprise et en conseil. Auditrice de certification QSE
-                  en France et à l’international, COO de start-up, spécialiste des processus et de
+                  en France et à l’international, ancienne COO de start-up, spécialiste des processus et de
                   l’amélioration des organisations.
                 </p>
               </article>
@@ -362,8 +381,7 @@ function App() {
                 <strong>Vision stratégique · Leadership · Projets complexes</strong>
                 <p>
                   20 ans de direction dans l’automobile, ancien Directeur Qualité d’un programme de
-                  500 M€, executive coach et formateur. Plus de 10 000 problèmes traités avec les
-                  méthodes de résolution de problèmes.
+                  500 M€. Depuis 10 ans, il accompagne dirigeants et managers vers leurs objectifs. Créateur de la méthode SORAVV, plus de 10 000 problèmes résolus.
                 </p>
               </article>
             </div>
@@ -386,7 +404,8 @@ function App() {
                     <span className="review-number">0{index + 1}</span>
                     <div className="review-quote">
                       <MessageSquareQuote aria-hidden="true" size={28} />
-                      <blockquote>{review.quote}</blockquote>
+                      <blockquote lang={review.translation ? "en" : "fr"}>{review.quote}</blockquote>
+                      {review.translation && <p className="review-translation" lang="fr">« {review.translation} »</p>}
                     </div>
                     <figcaption>
                       <strong>{review.name}</strong>
@@ -429,21 +448,6 @@ function App() {
           </div>
         </section>
 
-        <section className="custom-training-band">
-          <div>
-            <span className="section-kicker">Formation sur mesure</span>
-            <h2>Un autre besoin ?</h2>
-            <p>
-              Négociation, prise de parole, IA, formation de formateurs… Nous concevons la
-              formation-action qui vous correspond.
-            </p>
-          </div>
-          <a href="#contact" className="primary-action">
-            Nous consulter
-            <ArrowUpRight aria-hidden="true" size={18} />
-          </a>
-        </section>
-
         <section className="belief-band" aria-label="La promesse Acteo">
           <p>Une formation ne devrait pas se terminer par « Merci, au revoir ».</p>
           <h2>Chez Acteo, la formation se termine quand vous avez commencé à l’utiliser.</h2>
@@ -455,8 +459,7 @@ function App() {
             <span className="section-kicker">Contact</span>
             <h2>Un besoin, une équipe, un challenge ?</h2>
             <p>
-              Décrivez-nous la situation en quelques lignes. Nous revenons vers vous pour identifier
-              le format le plus utile : formation existante ou accompagnement sur mesure.
+              Décrivez-nous la situation en quelques lignes. Nous vous aidons à choisir la bonne formule : un mois à la carte, le parcours complet ou un accompagnement sur mesure.
             </p>
             <div className="contact-stat">
               <BarChart3 aria-hidden="true" />
@@ -478,13 +481,12 @@ function App() {
               <input name="email" type="email" placeholder="vous@entreprise.com" required />
             </label>
             <label>
-              Besoin prioritaire
+              Ce qui m’intéresse
               <select name="service" defaultValue="Je ne sais pas encore">
-                <option>Leadership</option>
-                <option>Communication</option>
-                <option>Management transversal</option>
-                <option>Résolution de problèmes</option>
-                <option>ISO 9001 ou ISO 14001</option>
+                <option>Un mois à la carte</option>
+                <option>Formule Essentiel</option>
+                <option>Formule Accompagné</option>
+                <option>Formule Équipe</option>
                 <option>Formation sur mesure</option>
                 <option>Je ne sais pas encore</option>
               </select>

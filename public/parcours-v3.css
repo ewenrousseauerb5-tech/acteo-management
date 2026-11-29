@@ -1,0 +1,57 @@
+.parcours-introduction { max-width:790px; margin:22px 0 0; color:#647382; font-size:1rem; line-height:1.85; }
+.hero-booking { display:inline-block; margin-top:18px; color:#aabbb5; font-size:.85rem; text-underline-offset:5px; }
+.hero-booking:hover { color:#86cfad; }
+.programme-card-number { font-weight:650; white-space:nowrap; }
+.programme-month-button { align-self:flex-start; margin-top:14px; padding:5px 0; border:0; border-bottom:1px solid currentColor; color:var(--card-ink); background:none; font-size:.78rem; font-weight:600; text-underline-offset:5px; cursor:pointer; }
+.programme-month-button:focus-visible { outline:2px solid currentColor; outline-offset:5px; }
+.fridays-panel { margin-top:36px; padding:36px; border:1px solid #d6e2dd; border-radius:15px; background:#fff; }
+.fridays-panel > h3 { margin:10px 0 30px; color:#183529; font-size:1.5rem; line-height:1.35; letter-spacing:-.03em; }
+.fridays-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:26px; padding:0; margin:0; list-style:none; }
+.fridays-grid li { border-top:2px solid #86cfad; padding-top:19px; }
+.friday-label { color:#41765a; font-size:.68rem; text-transform:uppercase; letter-spacing:.07em; font-weight:750; }
+.fridays-grid h4 { margin:13px 0 10px; color:#1b3549; font-size:1.05rem; font-weight:700; }
+.fridays-grid p,.fridays-note { font-size:.86rem; line-height:1.8; color:#61726b; }
+.fridays-panel .fridays-note { margin:25px 0 0; }
+.formulas-block { background:#fff; }
+.formulas-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; align-items:stretch; }
+.formula-card { display:flex; flex-direction:column; padding:25px; border:1px solid #dce4e0; border-radius:14px; background:#f8faf9; color:#20382d; }
+.formula-recommended { border:2px solid #62ad84; padding:24px; background:#edf5ef; box-shadow:0 10px 36px #183d320b; }
+.formula-badge { display:block; min-height:24px; margin-bottom:15px; color:#316d4b; font-size:.63rem; font-weight:800; letter-spacing:.09em; text-transform:uppercase; }
+.formula-card h3 { margin:0 0 15px; font-size:1.5rem; letter-spacing:-.03em; font-weight:700; }
+.formula-audience { min-height:6em; margin:0 0 24px; color:#627469; font-size:.83rem; line-height:1.8; }
+.formula-details { margin:0 0 28px; }
+.formula-details div { padding:18px 0; border-top:1px solid #d7e2da; }
+.formula-details dt { margin-bottom:9px; color:#52705e; font-size:.64rem; font-weight:750; letter-spacing:.07em; text-transform:uppercase; }
+.formula-details dd { margin:0; font-size:.84rem; line-height:1.85; }
+.formula-price { margin:auto 0 20px; font-size:1rem; font-weight:700; }
+.formula-action { display:flex; align-items:center; justify-content:center; width:100%; min-height:46px; padding:13px 10px; border:1px solid #b9cfc0; border-radius:7px; background:transparent; color:#254d36; font-size:.81rem; font-weight:700; cursor:pointer; }
+.formula-recommended .formula-action { color:#fff; background:#22543d; border-color:#22543d; }
+.formula-action:hover { background:#d6eadc; color:#183d32; }
+.formula-action:focus-visible { outline:3px solid #4ea173; outline-offset:4px; }
+.formula-note { max-width:750px; margin:25px 0 0; color:#738079; font-size:.8rem; line-height:1.8; }
+.review-translation { display:block; margin:22px 0 0; padding-top:20px; border-top:1px solid #d7e3dd; color:#64776d; font-size:clamp(.9rem,1.2vw,1.05rem); font-weight:400; line-height:1.8; letter-spacing:0; }
+.nav-links { gap:clamp(12px,1.6vw,25px); }
+.nav-links a { white-space:nowrap; }
+@media(max-width:1100px) {
+  .formulas-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
+  .formula-audience { min-height:3.6em; }
+  .fridays-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:760px) {
+  .parcours-introduction { font-size:.92rem; }
+  .fridays-panel { padding:25px; }
+  .fridays-panel > h3 { font-size:1.3rem; }
+  .fridays-grid { grid-template-columns:1fr; gap:22px; }
+  .fridays-grid li { display:grid; grid-template-columns:110px minmax(0,1fr); gap:8px 14px; }
+  .friday-label { grid-row:span 2; padding-top:3px; line-height:1.6; }
+  .fridays-grid h4 { margin:0; }
+  .fridays-grid p { margin:0; }
+  .formulas-grid { grid-template-columns:1fr; }
+  .formula-card { padding:26px; }
+  .formula-recommended { padding:25px; }
+  .formula-badge { min-height:0; margin-bottom:12px; }
+  .formula-badge:empty { display:none; }
+  .formula-audience { min-height:0; }
+  .review-translation { font-size:.9rem; margin-top:16px; padding-top:16px; }
+}
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto !important; } }

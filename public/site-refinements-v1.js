@@ -1,8 +1,8 @@
 const steps = [
-  ['Comprendre', 'Concepts · méthodes · situations réelles', 'J0', 'Acquérir les concepts, les méthodes et les outils à partir de vos situations réelles.'],
-  ['Appliquer', 'Outils · expérimentation terrain', 'J+1 à J+13', 'Expérimenter les outils sur le terrain et mettre votre plan d’action en pratique.'],
-  ['Ancrer', 'Réunion de suivi à J+14', 'J+14 · Réunion de suivi', 'Une réunion à 14 jours pour partager vos retours d’expérience, lever les blocages et consolider les acquis.'],
-  ['Optimiser', 'Retours · ajustements · progrès', 'Après J+14', 'Ajuster vos pratiques à partir des retours terrain et poursuivre les progrès dans la durée.'],
+  ['Comprendre', 'Vendredi 1 · Les bases', 'Vendredi 1', 'Une demi-journée pour acquérir les concepts, les méthodes et les outils à partir de vos situations réelles.'],
+  ['Appliquer', 'Vendredi 2 · Atelier 1', 'Vendredi 2', 'Un premier atelier pour partager vos essais sur le terrain.'],
+  ['Ancrer', 'Vendredi 3 · Suivi à J+14', 'Vendredi 3 · J+14', 'Une heure pour partager vos retours, lever les blocages et consolider les acquis.'],
+  ['Progresser', 'Vendredi 4 · Atelier 2', 'Vendredi 4', 'Un second atelier pour approfondir, avant le thème suivant.'],
 ];
 function updateOriginalMethod() {
   const course = document.getElementById('courses');
@@ -11,7 +11,7 @@ function updateOriginalMethod() {
   const list = course.querySelector('.course-list');
   if (!timeline || !list) return;
   course.dataset.methodRefined = 'true';
-  timeline.setAttribute('aria-label', 'Méthode Acteo : comprendre, appliquer, ancrer à J+14 et optimiser');
+  timeline.setAttribute('aria-label', 'Méthode Acteo : comprendre, appliquer, ancrer à J+14 et progresser');
   timeline.querySelectorAll('.motion-step').forEach((node, index) => {
     if (!steps[index]) return;
     node.querySelector('strong').textContent = steps[index][0];
@@ -30,7 +30,7 @@ function updateOriginalMethod() {
   });
   const closing = document.createElement('p');
   closing.className = 'course-closing';
-  closing.textContent = 'Comprendre → Appliquer → Ancrer → Optimiser';
+  closing.textContent = 'Comprendre → Appliquer → Ancrer → Progresser';
   list.replaceChildren(...cards, closing);
 }
 function normalizePublishedCopy() {
