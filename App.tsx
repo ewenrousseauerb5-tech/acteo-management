@@ -272,7 +272,7 @@ function App() {
             <p className="programme-loading">Chargement des programmes…</p>
           </div>
           <p className="session-note">
-            Prochaine promotion : dates à confirmer. Groupes de 5 à 10 participants pour garder de vrais échanges.
+            Prochaine session à partir de février 2027. Groupes de 5 à 10 participants pour garder de vrais échanges.
           </p>
         </section>
 

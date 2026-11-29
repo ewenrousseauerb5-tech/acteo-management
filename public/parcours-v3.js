@@ -55,10 +55,10 @@ function mountFormulas() {
         if (plan.interest === 'Un mois à la carte') document.getElementById('services')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         else chooseFormula(plan.interest);
       });
-      card.append(badge, el('h3', '', plan.name), el('p', 'formula-audience', plan.audience), details, el('p', 'formula-price', plan.name === 'Équipe' ? 'Sur devis' : 'Tarifs sur demande'), button);
+      card.append(badge, el('h3', '', plan.name), el('p', 'formula-audience', plan.audience), details, el('p', 'formula-price', 'Nous consulter'), button);
       grid.append(card);
     });
-    section.replaceChildren(heading, grid, el('p', 'formula-note', 'Les tarifs, les conditions d’inscription et les prochaines disponibilités vous seront précisés lors de notre échange.'));
+    section.replaceChildren(heading, grid, el('p', 'formula-note', 'Nous consulter pour les prix de la session seule ou du programme complet.'));
   }
   const custom = document.querySelector('.custom-training-band');
   if (custom && section.nextElementSibling !== custom) section.after(custom);
@@ -109,7 +109,7 @@ function updateCopy() {
     setText('#services .section-heading h2', '5 mois pour faire progresser vos managers et votre organisation.');
     const heading = services.querySelector('.section-heading');
     if (!heading.querySelector('.parcours-introduction')) heading.append(el('p', 'parcours-introduction', 'Un thème par mois, dans un ordre qui a du sens : on commence par soi et son équipe, on termine par le système qui apporte la cohésion à l’organisation. Chaque mois peut aussi se suivre seul.'));
-    setText('#services .session-note', 'Prochaine promotion : dates à confirmer. Groupes de 5 à 10 participants pour garder de vrais échanges.');
+    setText('#services .session-note', 'Prochaine session à partir de février 2027. Groupes de 5 à 10 participants pour garder de vrais échanges.');
     fourFridays(services);
   }
   setText('#courses .course-intro > h2', 'Chaque mois : comprendre, appliquer, ancrer.');
