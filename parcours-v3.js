@@ -134,7 +134,7 @@ function updateCopy() {
   if (select && !select.dataset.parcoursReady) {
     select.dataset.parcoursReady = 'true';
     const old = select.value;
-    select.replaceChildren(...interests.map(text => { const option = el('option', '', text); option.value = text; return option; }));
+    select.replaceChildren(...interests.map(text => { const option = el('option', '', text); option.value = text; option.defaultSelected = text === 'Je ne sais pas encore'; return option; }));
     select.value = interests.includes(old) ? old : 'Je ne sais pas encore';
     const label = select.closest('label');
     const textNode = [...label.childNodes].find(n => n.nodeType === Node.TEXT_NODE);
