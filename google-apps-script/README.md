@@ -1,37 +1,32 @@
-# Acteo contact migration — staging
+# Acteo contact — Google Sheets & Resend
 
-Project: https://script.google.com/home/projects/1Qbk-BDFXtKhEbPu0QBiVB0nwo5EdtbSe8Hhv0UFpnrXSPLnAky6DbGsE/edit
+Live since 2026-11-29: https://landing.acteomanagement.com/#contact
 
-Status (2026-11-29): Google authorization completed; setup executed successfully and private sheet created. Resend secret, deployment and live tests pending. Production still uses Supabase. The logged-in Resend account ewenrousseauerb5@gmail.com has no domains; waiting for the Acteo sending account.
+The contact form saves to a private Google Sheet and sends the original team notification and customer confirmation with Resend. It no longer depends on Supabase. Historical Supabase data has not been deleted.
 
-Private contact sheet: https://docs.google.com/spreadsheets/d/1n7Ae1HDpyQu-U8q2hhdJ4W9j3FXa9kTOpNQMolh7oI4/edit
 
-`Code.gs` is the deployable service, including the original Acteo email HTML and subjects. `backend.js` is the service portion; regenerate Code.gs rather than appending it twice.
+Administrative links and private spreadsheet identifiers are kept out of this public README. Access the project and contact sheet through the owner’s Google Drive.
 
-## Activate
+## Verified
 
-1. Authorize the Apps Script project for Sheets, external HTTP requests and the retry trigger. Run `setup` once: it creates a private `Acteo — Demandes de contact` spreadsheet and a ten-minute retry trigger. Note the spreadsheet URL in its execution log.
-2. Set `RESEND_API_KEY` in **Project settings → Script properties**, never in source or frontend code. Optional `RESEND_FROM` and `CONTACT_TO` should match the current Supabase configuration. Defaults are `Acteo Management <d.bessot@acteomanagement.com>` and `d.bessot@acteomanagement.com`.
-3. Deploy a web app executing as the owner, accessible to anonymous visitors. This makes only the write endpoint public; the spreadsheet stays private. Record its `/exec` URL.
-4. Test a valid submission in a browser from the landing origin using `createSheetsSubmitter`; verify one row, both Resend receipts and delivered events. Use explicitly labelled test data and an authorized test recipient. Confirm retries with the same request ID do not add rows or send duplicate emails. Confirm rejected requests never show success.
-5. Wire `installSheetsTransport(verifiedEndpoint)` in a small module loaded before the existing published bundle. This intercepts only the old contact endpoint. In App.tsx, replace the old submitForm function with the same `createSheetsSubmitter(verifiedEndpoint)` so future builds use Sheets directly.
-6. Publish the standalone module, transport and HTML change to `gh-pages`; publish the source change to `main`. Do not upload the legacy compiled bundle (it contains an unrelated client-side dashboard credential).
-7. Test the real form on HTTPS: successful save, both emails, form reset and no calls to Supabase. Keep Supabase and its existing data until all checks pass. No automatic fallback after cutover: ambiguous network failures must not generate duplicate requests in two systems.
-8. After verification, remove Supabase from the form path. Do not permanently delete its project or historical contact data without a separate explicit decision and backup.
+The initial browser test saved one row. After the real Resend key was configured, both queued emails received separate Resend acceptance IDs. A second test through the actual HTTPS landing form saved row 3, received both Resend acceptance IDs, cleared the fields and displayed the success message. Inbox delivery was not independently checked. Eight local tests and a Vite production build passed.
 
-## Behaviour
+## Deployment
 
-- Each submission has a UUID; retries within the same page retain it after a failed request.
-- Rows are saved before sending emails; a successful response means the request is durably stored.
-- Each email receipt is stored separately; pending messages retry every ten minutes.
-- Stable Resend idempotency keys protect against an interrupted receipt write. Automatic retries stop at 23 hours, before Resend's 24-hour idempotency window expires.
-- Input validation, spreadsheet formula escaping, honeypot, per-email cooldown and a 50-submission daily ceiling limit misuse. These limits can be adjusted for actual traffic.
-- The browser requires readable `{ok:true}` JSON; `no-cors` opaque responses are never accepted as success.
+`Code.gs` contains the deployable service and preserved original email HTML. Web app version 1 executes as the owner, accepts anonymous submissions and exposes no stored contacts. Script properties contain `SPREADSHEET_ID`, `RESEND_API_KEY`, `RESEND_FROM` and `CONTACT_TO`. Keep the real API key only in script properties; never replace it with masking dots or commit it to source.
 
-Google Apps Script has service quotas; this implementation avoids Supabase's inactivity pause but is not an unlimited service.
+`public/contact-transport-v1.js` implements acknowledged submission with a UUID and text/plain POST to avoid unsupported CORS preflight. `App.tsx` calls it directly for future source builds. The existing gh-pages bundle is connected through `contact-sheets-v1.js`, loaded before that bundle. The compatibility bridge intercepts only the exact legacy form URL and sends contacts to Google; it never falls back to Supabase. Unrelated requests are unchanged. The disabled newsletter is not enabled by this migration.
 
-## Live staging check — 2026-11-29
+Publish only the clean standalone assets and HTML when maintaining this legacy gh-pages build. Do not upload the unrelated compiled dashboard credential. The original Supabase function and data remain for historical preservation and can be retired separately without affecting new form submissions.
 
-Deployed version 1: https://script.google.com/macros/s/AKfycbwAsGyfA4AlT9fZG8hsGNp2mczYm4-ZCL8ja973HKW1n9MzNEKTRgr7HK7GVm5D0h2Y/exec
+## Reliability and limits
 
-Browser POST from localhost received readable `{ok:true}`; test contact saved to row 2. Both email receipts absent. Private `checkResendConfiguration` execution confirmed `keyPresent:true`, `keyFormatValid:false`, `maskedPlaceholderOnly:true`: the saved key consists only of literal bullet characters. Replace this placeholder with the real API key using the authorized Resend computer. No real key was read or exposed. Retry existing queued test instead of adding another row. Public landing remains unchanged on Supabase.
+- Requests are durably saved before email attempts. Successful JSON acknowledgement means the contact was recorded.
+- Email receipt columns are independent. The owner-authorized trigger `retryPendingEmails` runs every ten minutes and retries only missing receipts.
+- Resend idempotency keys prevent duplicate mail after interrupted receipt writes. Automatic retries stop at 23 hours, before the 24-hour deduplication window expires. Check manually when a missing receipt is older.
+- Invalid input is rejected; spreadsheet formulas are escaped; honeypot, one-minute per-email cooldown and 50 new requests per UTC day limit misuse.
+- A UUID is retained in the page after a failed request so a manual retry does not create another row.
+- Browser errors and opaque responses never produce false success.
+- Apps Script and Resend quotas still apply.
+
+To update deployed backend code, save the editor, create a new version of the existing deployment and keep the endpoint URL stable. Updating script properties does not require redeploying. `checkResendConfiguration` is a private editor diagnostic that prints only validity booleans, never the key.
