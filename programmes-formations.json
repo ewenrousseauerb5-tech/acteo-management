@@ -1,384 +1,337 @@
 [
   {
     "id": "leadership",
+    "month": 1,
     "category": "LEADERSHIP",
     "title": "De manager à leader coach",
     "teaser": "Poser un cadre, responsabiliser et mettre ses collaborateurs en action.",
-    "duration": "1 jour + 1 h de suivi à J+14",
     "intro": "Arrêtez de donner toutes les réponses. Posez un cadre clair, faites grandir vos collaborateurs et mettez-les en action.",
     "audience": "managers récemment promus, encadrants de proximité, chefs de projet qui animent une équipe.",
     "objectives": [
-      "poser un cadre clair : attentes, rôles, règles d'équipe",
-      "passer de « donner la solution » à « faire trouver la solution »",
-      "donner un feedback qui fait progresser, en reconnaissance comme en recadrage",
-      "conduire un entretien de mise en action : une décision, une action sous sept jours, une mesure"
+      "poser un cadre clair",
+      "faire trouver la solution plutôt que la donner",
+      "donner un feedback qui fait progresser",
+      "conduire un entretien de mise en action"
     ],
-    "method": null,
     "schedule": [
       {
-        "time": "8h30",
+        "time": "9h00",
         "title": "Vos situations",
-        "description": "Chaque participant apporte une situation de management réelle, travaillée toute la journée."
+        "description": "Chacun apporte une situation de management réelle."
       },
       {
-        "time": "9h00",
-        "title": "Manager ou leader coach : ce qui change",
-        "description": "Autodiagnostic de son style, ce que l'on garde, ce que l'on lâche."
+        "time": "9h20",
+        "title": "Manager ou leader coach",
+        "description": "Autodiagnostic de son style : ce que l'on garde, ce que l'on lâche."
       },
       {
         "time": "10h00",
         "title": "Poser le cadre",
-        "description": "Attentes, rôles et règles d'équipe. Chacun rédige la charte de son équipe."
+        "description": "Attentes, rôles, règles d'équipe. Chacun rédige la charte de son équipe."
       },
       {
-        "time": "11h00",
-        "title": "La posture de coach",
-        "description": "Questions ouvertes, écoute, silence, reformulation. Pratique en trinômes."
-      },
-      {
-        "time": "12h30",
-        "title": "Déjeuner",
+        "time": "10h45",
+        "title": "Pause",
         "description": ""
       },
       {
-        "time": "13h30",
+        "time": "11h00",
         "title": "Le feedback qui fait progresser",
-        "description": "Faits, impact, attente. Jeux de rôle sur vos cas."
+        "description": "Faits, impact, attente. Mises en situation sur vos cas."
       },
       {
-        "time": "14h45",
-        "title": "Ce qui fait agir",
-        "description": "Les leviers de la motivation, et comment les adapter à chaque collaborateur."
-      },
-      {
-        "time": "15h30",
+        "time": "11h45",
         "title": "L'entretien de mise en action",
-        "description": "Une décision, une action sous sept jours, une mesure. Simulation filmée ou observée."
+        "description": "Une décision, une action sous sept jours, une mesure."
       },
       {
-        "time": "16h15",
+        "time": "12h15",
         "title": "Votre engagement",
-        "description": "Chacun choisit l'entretien qu'il mènera avant le suivi."
+        "description": "L'entretien que vous mènerez avant le suivi."
       }
     ],
-    "programmeNote": null,
-    "followUp": "chacun raconte son entretien, ce qui a marché, ce qui a coincé. On ajuste ensemble.",
-    "followUpDate": "4 décembre 2026",
-    "takeaways": "un modèle de charte d'équipe, une fiche feedback, la trame de l'entretien de mise en action, votre plan d'action.",
-    "session": "20 novembre 2026",
-    "hours": "8h30–12h30 · 13h30–16h30",
-    "format": "À distance",
-    "group": "6 à 12 participants prévus, effectif à confirmer",
-    "languages": "Français ; espagnol et anglais sur demande",
-    "price": "Sur demande",
-    "trainer": "Votre formateur : Laurent Rousseau, associé Acteo Management, ancien Directeur Qualité PSA. Il accompagne dirigeants et managers vers leurs objectifs depuis dix ans. Certifié en neurosciences de la motivation (INA Paris).",
-    "trainerName": "Laurent Rousseau",
-    "trainerPhoto": "/laurent-rousseau.jpg",
-    "moduleNote": null
+    "workshops": [
+      "Recadrer sans démotiver",
+      "Déléguer et responsabiliser"
+    ],
+    "followUp": "chacun raconte son entretien, ce qui a marché, ce qui a coincé.",
+    "takeaways": "un modèle de charte d'équipe, une fiche feedback, la trame de l'entretien de mise en action.",
+    "duration": "4 vendredis · 6 h 30",
+    "format": "En visio",
+    "hours": "Bases : 9h00–12h30 · 2 ateliers d’1 h · 1 h de suivi à J+14",
+    "group": "5 à 10 participants",
+    "languages": "En français ; en espagnol ou en anglais sur demande.",
+    "price": "Tarifs sur demande",
+    "session": "Prochaine promotion : dates à confirmer",
+    "programmeNote": "Vendredi 1 · Une demi-journée pour poser les bases. Fin à 12h30."
   },
   {
     "id": "communication",
+    "month": 2,
     "category": "COMMUNICATION",
     "title": "Adapter sa communication à chaque profil",
-    "teaser": "Quatre styles comportementaux pour parler à chacun avec plus d'impact.",
-    "duration": "2 h + 1 h de suivi à J+14",
-    "intro": "Le même message ne passe pas de la même façon chez tout le monde. Apprenez à repérer le style de votre interlocuteur et à lui parler dans sa langue.",
-    "audience": "managers, chefs de projet, commerciaux, fonctions support, toute personne qui doit convaincre ou faire adhérer.",
+    "teaser": "Quatre profils pour parler à chacun avec plus d'impact.",
+    "intro": "Le même message ne passe pas de la même façon chez tout le monde. Apprenez à repérer le profil de votre interlocuteur et à lui parler dans sa langue.",
+    "audience": "managers, chefs de projet, fonctions support, toute personne qui doit convaincre ou faire adhérer.",
     "objectives": [
-      "reconnaître votre propre style et ses angles morts",
-      "repérer en quelques minutes le style de votre interlocuteur : mots, rythme, voix, gestes",
-      "ajuster votre rythme, votre vocabulaire et le niveau de détail à chaque profil",
-      "préparer un échange important avec une personne précise"
+      "reconnaître votre profil et ses angles morts",
+      "repérer celui de l'autre en quelques minutes",
+      "adapter rythme, mots et niveau de détail",
+      "questionner pour faire parler"
     ],
-    "method": null,
     "schedule": [
       {
         "time": "9h00",
         "title": "Le message qui n'est pas passé",
-        "description": "Chacun partage une situation réelle où il ne s'est pas fait comprendre."
+        "description": "Chacun partage une situation où il ne s'est pas fait comprendre."
       },
       {
-        "time": "9h10",
-        "title": "Les quatre styles comportementaux",
-        "description": "Rapide ou posé, orienté tâche ou relation. Autopositionnement."
+        "time": "9h20",
+        "title": "Votre profil",
+        "description": "Test des quatre profils et lecture des résultats."
       },
       {
-        "time": "9h35",
-        "title": "Repérer le style de l'autre",
-        "description": "Les indices qui ne trompent pas : mots, rythme, voix, posture, micro-expressions."
+        "time": "9h50",
+        "title": "Les quatre profils",
+        "description": "Ce qui motive chacun, ce qui l'agace, comment il décide."
       },
       {
-        "time": "10h00",
-        "title": "Adapter son message",
-        "description": "Un même message réécrit pour les quatre profils, en sous-groupes."
-      },
-      {
-        "time": "10h35",
-        "title": "Sur vos cas",
-        "description": "Mise en situation avec un interlocuteur « difficile » choisi par le groupe."
-      },
-      {
-        "time": "10h55",
-        "title": "Votre engagement",
-        "description": "Une personne, un échange à tester avant le suivi."
-      }
-    ],
-    "programmeNote": null,
-    "followUp": "retours sur les échanges testés, profils difficiles à lire, ajustements.",
-    "followUpDate": "13 novembre 2026",
-    "takeaways": "la carte des quatre styles, une grille de repérage rapide, vos phrases d'ouverture par profil.",
-    "session": "30 octobre 2026",
-    "hours": "9h00–11h00",
-    "format": "À distance",
-    "group": "6 à 12 participants prévus, effectif à confirmer",
-    "languages": "Français ; espagnol et anglais sur demande",
-    "price": "Sur demande",
-    "trainer": "Votre formateur : Laurent Rousseau, associé Acteo Management. Conférencier et animateur de groupes, il forme les équipes avant-vente d'éditeurs de logiciels B2B à l'impact de leurs rendez-vous.",
-    "trainerName": "Laurent Rousseau",
-    "trainerPhoto": "/laurent-rousseau.jpg",
-    "moduleNote": null
-  },
-  {
-    "id": "organisation",
-    "category": "ORGANISATION",
-    "title": "Faire avancer sans lien hiérarchique",
-    "teaser": "Mobiliser et obtenir des engagements en projet, en processus ou en matriciel.",
-    "duration": "1 jour + 1 h de suivi à J+14",
-    "intro": "Vous devez obtenir des résultats de personnes qui ne dépendent pas de vous. Clarifiez les rôles, mobilisez et obtenez des engagements tenus.",
-    "audience": "chefs de projet, pilotes de processus, managers en organisation matricielle, fonctions support (qualité, RH, finance, achats).",
-    "objectives": [
-      "clarifier qui décide, qui fait et qui est consulté",
-      "cartographier vos interlocuteurs selon leur influence et leur adhésion",
-      "formuler une demande qui donne envie de dire oui",
-      "négocier priorités et ressources avec d'autres managers",
-      "suivre les engagements sans tomber dans la relance ou le conflit"
-    ],
-    "method": null,
-    "schedule": [
-      {
-        "time": "8h30",
-        "title": "Vos situations",
-        "description": "Chacun liste les personnes dont il dépend sans avoir autorité sur elles."
-      },
-      {
-        "time": "9h00",
-        "title": "Projet, processus, matriciel",
-        "description": "Ce qui change quand on ne décide pas seul. Les pièges classiques."
-      },
-      {
-        "time": "9h45",
-        "title": "Clarifier les rôles",
-        "description": "Matrice RACI, interfaces, points de décision. Exercice sur un projet réel."
-      },
-      {
-        "time": "11h00",
-        "title": "La carte des parties prenantes",
-        "description": "Influence × adhésion : alliés, indécis, opposants. Une stratégie pour chacun."
-      },
-      {
-        "time": "12h30",
-        "title": "Déjeuner",
+        "time": "10h30",
+        "title": "Pause",
         "description": ""
       },
       {
-        "time": "13h30",
-        "title": "Mobiliser sans imposer",
-        "description": "Donner du sens, partir de l'intérêt de l'autre, faire une demande claire."
+        "time": "10h45",
+        "title": "Repérer le profil de l'autre",
+        "description": "Mots, rythme, voix, posture, micro-expressions."
       },
       {
-        "time": "14h30",
-        "title": "Négocier priorités et ressources",
-        "description": "Deux managers, une même ressource : préparer, proposer, ne rien céder sans contrepartie."
+        "time": "11h20",
+        "title": "Adapter et questionner",
+        "description": "Un même message réécrit pour les quatre profils. L'art du questionnement."
       },
       {
-        "time": "15h30",
-        "title": "Obtenir et suivre les engagements",
-        "description": "Qui, quoi, quand. Rituels de suivi courts, relance sans tension."
+        "time": "12h00",
+        "title": "Sur vos cas",
+        "description": "Mise en situation avec un interlocuteur difficile."
       },
       {
-        "time": "16h15",
+        "time": "12h20",
         "title": "Votre engagement",
-        "description": "Une interface à clarifier ou une demande à faire avant le suivi."
+        "description": "Un échange à tester avant le suivi."
       }
     ],
-    "programmeNote": null,
-    "followUp": "ce que chacun a clarifié ou obtenu, les résistances rencontrées, les ajustements.",
-    "followUpDate": "20 novembre 2026",
-    "takeaways": "un modèle de RACI, la carte influence × adhésion, une trame de demande d'engagement.",
-    "session": "6 novembre 2026",
-    "hours": "8h30–12h30 · 13h30–16h30",
-    "format": "À distance",
-    "group": "6 à 12 participants prévus, effectif à confirmer",
-    "languages": "Français ; espagnol et anglais sur demande",
-    "price": "Sur demande",
-    "trainer": "Vos formateurs : Laurent Rousseau et/ou Delphine Bessot, selon la session. Laurent a dirigé la qualité d'un programme automobile de 400 fournisseurs et 600 personnes. Delphine a dirigé les opérations d'une PME et conduit des projets en groupement à l'international.",
-    "trainerName": "Équipe Acteo",
-    "trainerPhoto": "/acteo-portrait.png",
-    "moduleNote": null
+    "workshops": [
+      "Préparer un échange difficile",
+      "Présenter une idée et emporter l'adhésion"
+    ],
+    "followUp": "retours sur les échanges testés, profils difficiles à lire, ajustements.",
+    "takeaways": "votre profil, la carte des quatre profils, une grille de repérage rapide, vos phrases d'ouverture par profil.",
+    "duration": "4 vendredis · 6 h 30",
+    "format": "En visio",
+    "hours": "Bases : 9h00–12h30 · 2 ateliers d’1 h · 1 h de suivi à J+14",
+    "group": "5 à 10 participants",
+    "languages": "En français ; en espagnol ou en anglais sur demande.",
+    "price": "Tarifs sur demande",
+    "session": "Prochaine promotion : dates à confirmer",
+    "programmeNote": "Vendredi 1 · Une demi-journée pour poser les bases. Fin à 12h30."
+  },
+  {
+    "id": "organisation",
+    "month": 3,
+    "category": "EFFICACITÉ",
+    "title": "Organiser, prioriser, faire avancer",
+    "teaser": "Des priorités claires, des réunions utiles et des engagements tenus, même sans lien hiérarchique.",
+    "intro": "Moins de réunions inutiles, des priorités claires, des engagements tenus, y compris par ceux qui ne dépendent pas de vous.",
+    "audience": "managers, chefs de projet, pilotes de processus, responsables QSE, managers en organisation matricielle.",
+    "objectives": [
+      "trier urgent et important",
+      "animer des réunions courtes et utiles",
+      "clarifier qui décide et qui fait",
+      "obtenir et suivre des engagements sans lien hiérarchique"
+    ],
+    "schedule": [
+      {
+        "time": "9h00",
+        "title": "Où part votre temps",
+        "description": "Chacun fait le bilan d'une semaine type."
+      },
+      {
+        "time": "9h20",
+        "title": "Prioriser",
+        "description": "Urgent ou important, dire non, protéger les sujets de fond."
+      },
+      {
+        "time": "10h00",
+        "title": "Des réunions utiles",
+        "description": "Objectif, ordre du jour, décisions, relevé d'actions."
+      },
+      {
+        "time": "10h45",
+        "title": "Pause",
+        "description": ""
+      },
+      {
+        "time": "11h00",
+        "title": "Clarifier les rôles",
+        "description": "Matrice RACI, interfaces, points de décision, sur un projet réel."
+      },
+      {
+        "time": "11h40",
+        "title": "Faire avancer sans lien hiérarchique",
+        "description": "Partir de l'intérêt de l'autre, faire une demande claire, suivre sans relancer à l'infini."
+      },
+      {
+        "time": "12h15",
+        "title": "Votre engagement",
+        "description": "Une réunion à transformer ou une interface à clarifier."
+      }
+    ],
+    "workshops": [
+      "Négocier priorités et ressources avec d'autres managers",
+      "Gagner du temps avec l'IA au quotidien"
+    ],
+    "followUp": "ce que chacun a changé, les résistances rencontrées, les ajustements.",
+    "takeaways": "une matrice de priorités, un modèle de réunion efficace, un modèle RACI, une trame de demande d'engagement.",
+    "duration": "4 vendredis · 6 h 30",
+    "format": "En visio",
+    "hours": "Bases : 9h00–12h30 · 2 ateliers d’1 h · 1 h de suivi à J+14",
+    "group": "5 à 10 participants",
+    "languages": "En français ; en espagnol ou en anglais sur demande.",
+    "price": "Tarifs sur demande",
+    "session": "Prochaine promotion : dates à confirmer",
+    "programmeNote": "Vendredi 1 · Une demi-journée pour poser les bases. Fin à 12h30."
   },
   {
     "id": "efficacite",
-    "category": "EFFICACITÉ",
+    "month": 4,
+    "category": "RÉSOLUTION DE PROBLÈMES",
     "title": "Résoudre durablement les problèmes",
     "teaser": "Trouver la vraie cause, agir juste, éviter la récidive.",
-    "duration": "1 jour + 1 h de suivi à J+14",
-    "intro": "Le même problème revient ? C'est qu'on a traité le symptôme. Une méthode en six étapes, éprouvée sur plus de 10 000 problèmes résolus, pour trouver la vraie cause et ne plus y revenir.",
-    "audience": "managers, chefs de projet, responsables qualité et production, équipes support. Toute personne qui traite des dysfonctionnements récurrents.",
+    "intro": "Le même problème revient ? C'est qu'on a traité le symptôme. Une méthode en six étapes, éprouvée sur plus de 10 000 problèmes résolus.",
+    "audience": "managers, chefs de projet, responsables qualité et production, équipes support.",
     "objectives": [
-      "décrire un problème avec des faits, pas des opinions",
+      "décrire un problème avec des faits",
       "remonter à la cause racine et la vérifier",
-      "choisir les bonnes actions et mesurer leur efficacité",
-      "verrouiller la solution pour éviter la récidive",
-      "utiliser les outils clés : QQOQCP, Ishikawa, 5 pourquoi, 8D, AMDEC"
+      "choisir et valider les bonnes actions",
+      "verrouiller pour éviter la récidive"
     ],
-    "method": "La méthode SORAVV : Situer, Observer, Réfléchir, Adapter, Valider, Verrouiller. Créée et enseignée par Laurent Rousseau, elle structure toute la journée.",
     "schedule": [
       {
-        "time": "8h30",
-        "title": "Vos problèmes",
-        "description": "Chacun apporte un problème réel et récurrent, traité en binôme toute la journée."
-      },
-      {
         "time": "9h00",
-        "title": "Pourquoi les problèmes reviennent",
-        "description": "Symptôme ou cause, curatif ou correctif. Ce que coûte un problème mal résolu."
+        "title": "Vos problèmes",
+        "description": "Chacun apporte un problème réel et récurrent, traité en binôme."
       },
       {
-        "time": "9h30",
+        "time": "9h20",
+        "title": "Pourquoi les problèmes reviennent",
+        "description": "Symptôme ou cause, curatif ou correctif. La méthode SORAVV."
+      },
+      {
+        "time": "9h45",
         "title": "Situer et Observer",
-        "description": "Décrire le problème (QQOQCP), séparer faits et opinions, aller voir sur le terrain."
+        "description": "QQOQCP, faits ou opinions, aller voir sur le terrain."
+      },
+      {
+        "time": "10h30",
+        "title": "Pause",
+        "description": ""
       },
       {
         "time": "10h45",
         "title": "Réfléchir",
-        "description": "Ishikawa et 5 pourquoi pour remonter à la cause racine, puis la vérifier."
+        "description": "Ishikawa et 5 pourquoi pour remonter à la cause racine."
       },
       {
-        "time": "12h30",
-        "title": "Déjeuner",
-        "description": ""
+        "time": "11h30",
+        "title": "Adapter, Valider, Verrouiller",
+        "description": "Choisir les actions, prouver qu'elles marchent, standardiser."
       },
       {
-        "time": "13h30",
-        "title": "Adapter",
-        "description": "Choisir et prioriser les actions. Qui, quoi, quand."
-      },
-      {
-        "time": "14h30",
-        "title": "Valider",
-        "description": "Prouver que l'action a marché : indicateur, seuil, durée d'observation."
-      },
-      {
-        "time": "15h15",
-        "title": "Verrouiller",
-        "description": "Standardiser, partager, étendre aux cas similaires. Les repères 8D et AMDEC pour anticiper."
-      },
-      {
-        "time": "16h00",
-        "title": "Restitution",
-        "description": "Chaque binôme présente son problème en trois minutes."
-      },
-      {
-        "time": "16h20",
+        "time": "12h15",
         "title": "Votre engagement",
         "description": "Le problème que vous mènerez au bout avant le suivi."
       }
     ],
-    "programmeNote": null,
+    "workshops": [
+      "Vos problèmes en direct : analyse en groupe",
+      "8D et AMDEC pour ne plus y revenir"
+    ],
     "followUp": "où en est chaque problème, les causes qui résistent, les actions à valider.",
-    "followUpDate": "27 novembre 2026",
-    "takeaways": "la fiche SORAVV prête à l'emploi, les trames Ishikawa et 5 pourquoi, votre problème analysé.",
-    "session": "13 novembre 2026",
-    "hours": "8h30–12h30 · 13h30–16h30",
-    "format": "À distance",
-    "group": "6 à 12 participants prévus, effectif à confirmer",
-    "languages": "Français ; espagnol et anglais sur demande",
-    "price": "Sur demande",
-    "trainer": "Votre formateur : Laurent Rousseau, 18 ans chez PSA, ancien Directeur Qualité du programme C4 Picasso (500 M€, 400 fournisseurs). Il a mené une usine de 500 000 véhicules par an des derniers rangs des enquêtes qualité à la première place de son segment en Europe.",
-    "trainerName": "Laurent Rousseau",
-    "trainerPhoto": "/laurent-rousseau.jpg",
-    "moduleNote": null
+    "takeaways": "la fiche SORAVV, les trames Ishikawa et 5 pourquoi, votre problème analysé.",
+    "duration": "4 vendredis · 6 h 30",
+    "format": "En visio",
+    "hours": "Bases : 9h00–12h30 · 2 ateliers d’1 h · 1 h de suivi à J+14",
+    "group": "5 à 10 participants",
+    "languages": "En français ; en espagnol ou en anglais sur demande.",
+    "price": "Tarifs sur demande",
+    "session": "Prochaine promotion : dates à confirmer",
+    "programmeNote": "Vendredi 1 · Une demi-journée pour poser les bases. Fin à 12h30."
   },
   {
     "id": "iso",
-    "category": "SYSTÈMES DE MANAGEMENT",
-    "title": "ISO 9001 & ISO 14001 – Version 2026",
-    "teaser": "Ce qui change, et ce que cela implique concrètement pour votre organisation.",
-    "duration": "2 × 2 h + 1 h de suivi à J+14",
-    "intro": "Les deux normes évoluent. Comprenez ce qui change vraiment, ce que chaque exigence implique sur le terrain, et repartez avec votre plan de mise à jour.",
-    "audience": "directions, responsables QSE, pilotes de processus, auditeurs internes. Les deux modules peuvent se suivre séparément.",
+    "month": 5,
+    "category": "SYSTÈME DE MANAGEMENT",
+    "title": "Faire vivre son système de management",
+    "teaser": "Au-delà de la norme : relier le système au management, aux risques et opportunités, et aux versions ISO 2026.",
+    "intro": "Faites de votre système de management un outil de pilotage, relié à vos décisions et prêt pour les versions ISO 2026.",
+    "audience": "directions, responsables QSE, pilotes de processus, auditeurs internes.",
     "objectives": [
-      "distinguer ce qui reste de la version 2015 et ce qui est nouveau en 2026",
-      "traduire chaque nouveauté en pratiques concrètes pour votre organisation",
-      "identifier les écarts de votre système actuel",
-      "bâtir un plan de mise à jour priorisé et daté"
+      "mettre en œuvre un système qui sert le management",
+      "relier processus, objectifs et pilotage",
+      "intégrer les risques et opportunités dans les décisions",
+      "identifier ce que changent ISO 9001 et ISO 14001 en 2026"
     ],
-    "method": null,
     "schedule": [
       {
-        "time": "9h00–11h00",
-        "title": "Module 1 – ISO 9001 version 2026",
-        "description": ""
-      },
-      {
         "time": "9h00",
-        "title": "L'essentiel qui ne change pas",
-        "description": "Rappels de la version 2015 : contexte, approche processus, risques et opportunités."
+        "title": "Votre système aujourd'hui",
+        "description": "À quoi sert-il vraiment ? Tour de table."
       },
       {
-        "time": "9h30",
-        "title": "Ce qui change",
-        "description": "Les nouveautés 2026 expliquées exigence par exigence, avec des exemples terrain."
+        "time": "9h20",
+        "title": "Au-delà de la norme",
+        "description": "Un système au service du management, pas de la certification seule."
       },
       {
-        "time": "10h15",
-        "title": "Autodiagnostic",
-        "description": "Chacun repère les écarts de son propre système. Quiz corrigé."
+        "time": "10h00",
+        "title": "Processus, objectifs, pilotage",
+        "description": "Relier la cartographie aux objectifs et aux revues qui décident."
       },
       {
         "time": "10h45",
-        "title": "Votre plan",
-        "description": "Priorités, responsables, calendrier de mise à jour."
-      },
-      {
-        "time": "13h30–15h30",
-        "title": "Module 2 – ISO 14001 version 2026",
+        "title": "Pause",
         "description": ""
       },
       {
-        "time": "13h30",
-        "title": "L'essentiel qui ne change pas",
-        "description": "Rappels de la version 2015 : aspects environnementaux, obligations de conformité, cycle de vie."
+        "time": "11h00",
+        "title": "Risques et opportunités",
+        "description": "De l'exigence à l'outil de décision, sur vos cas."
       },
       {
-        "time": "14h00",
-        "title": "Ce qui change",
-        "description": "Les évolutions environnementales et l'amendement climat, traduits en pratiques de site."
+        "time": "11h40",
+        "title": "ISO 9001 et ISO 14001 version 2026",
+        "description": "Ce qui change, et ce que cela implique concrètement."
       },
       {
-        "time": "14h45",
-        "title": "Autodiagnostic",
-        "description": "Repérage des écarts sur votre système. Quiz corrigé."
-      },
-      {
-        "time": "15h15",
-        "title": "Votre plan",
-        "description": "Priorités et calendrier, articulés avec le plan ISO 9001."
+        "time": "12h15",
+        "title": "Votre engagement",
+        "description": "La première action de votre plan de mise à jour."
       }
     ],
-    "programmeNote": "Les exemples et exercices s'adaptent au public : direction, pilotes de processus, équipes QSE ou auditeurs.",
+    "workshops": [
+      "Risques et opportunités : construire son outil",
+      "Votre plan de mise à jour ISO 2026"
+    ],
     "followUp": "questions d'interprétation, avancement des plans, points bloquants.",
-    "followUpDate": "4 décembre 2026",
-    "takeaways": "le support commenté, un tableau de correspondance 2015 → 2026, la grille d'autodiagnostic, votre plan de mise à jour.",
-    "session": "20 novembre 2026",
-    "hours": "9h00–11h00 (ISO 9001) · 13h30–15h30 (ISO 14001)",
-    "format": "À distance",
-    "group": "6 à 12 participants prévus, effectif à confirmer",
-    "languages": "Français ; espagnol et anglais sur demande",
-    "price": "Sur demande, par module ou pour les deux",
-    "trainer": "Votre formatrice : Delphine Bessot, 25 ans de QSE en entreprise et en conseil. Auditrice de certification pour AFNOR Certification, en France et à l'international, responsable d'audit certifiée ICA QSE.",
-    "trainerName": "Delphine Bessot",
-    "trainerPhoto": "/delphine-bessot.jpg",
-    "moduleNote": "Les deux modules peuvent se suivre séparément."
+    "takeaways": "une grille d'autodiagnostic, un tableau de correspondance 2015 → 2026, votre plan de mise à jour.",
+    "duration": "4 vendredis · 6 h 30",
+    "format": "En visio",
+    "hours": "Bases : 9h00–12h30 · 2 ateliers d’1 h · 1 h de suivi à J+14",
+    "group": "5 à 10 participants",
+    "languages": "En français ; en espagnol ou en anglais sur demande.",
+    "price": "Tarifs sur demande",
+    "session": "Prochaine promotion : dates à confirmer",
+    "programmeNote": "Vendredi 1 · Une demi-journée pour poser les bases. Fin à 12h30."
   }
 ]
