@@ -1,6 +1,6 @@
-import { chooseFormula } from './parcours-v3.js?v=20261129-final';
+import { chooseFormula } from './parcours-v3.js?v=20261129-prix-fevrier2027';
 const catalogueUrl = new URL('./programmes-formations.json', import.meta.url);
-catalogueUrl.searchParams.set('v', '20261129-parcours');
+catalogueUrl.searchParams.set('v', '20261129-prix-fevrier2027');
 const svg = (name) => {
   const paths = {
     leadership: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
