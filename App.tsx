@@ -23,9 +23,10 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import LinkedInDashboard from './components/LinkedInDashboard';
 import { Page } from './types';
+import { createSheetsSubmitter } from './public/contact-transport-v1.js';
 
 const bookingUrl = 'https://laurentrousseau.youcanbook.me';
-const formsEndpoint = 'https://vgdwofduvgawzkhannld.supabase.co/functions/v1/acteo-forms';
+const submitForm = createSheetsSubmitter('https://script.google.com/macros/s/AKfycbwAsGyfA4AlT9fZG8hsGNp2mczYm4-ZCL8ja973HKW1n9MzNEKTRgr7HK7GVm5D0h2Y/exec');
 
 type FormStatus = 'idle' | 'submitting' | 'success' | 'error';
 
@@ -143,18 +144,6 @@ function App() {
     );
     return () => window.clearInterval(timer);
   }, [currentPage]);
-
-  const submitForm = async (payload: Record<string, string>) => {
-    const response = await fetch(formsEndpoint, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload),
-    });
-
-    if (!response.ok) {
-      throw new Error('Form submission failed');
-    }
-  };
 
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
