@@ -1,4 +1,4 @@
-import { chooseFormula } from './parcours-v3.js?v=20261129';
+import { chooseFormula } from './parcours-v3.js?v=20261129-final';
 const catalogueUrl = new URL('./programmes-formations.json', import.meta.url);
 catalogueUrl.searchParams.set('v', '20261129-parcours');
 const svg = (name) => {
